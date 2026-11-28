@@ -1,0 +1,11 @@
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\bin\x64\Debug\БД.accdb
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\bin\x64\Debug\Busines.exe.config
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\bin\x64\Debug\Busines.exe
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\bin\x64\Debug\Busines.pdb
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\obj\x64\Debug\Busines.csproj.AssemblyReference.cache
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\obj\x64\Debug\Busines.Form1.resources
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\obj\x64\Debug\Busines.Properties.Resources.resources
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\obj\x64\Debug\Busines.csproj.GenerateResource.cache
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\obj\x64\Debug\Busines.csproj.CoreCompileInputs.cache
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\obj\x64\Debug\Busines.exe
+C:\Users\Tolia\Desktop\Практика учебная\Busines\Busines\obj\x64\Debug\Busines.pdb
