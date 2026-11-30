@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="WindowsFormsApp1.csproj" Id="f67f652c-6caa-4e82-a03e-a2c8fff8a2d3">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
