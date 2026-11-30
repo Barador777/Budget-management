@@ -1,0 +1,33 @@
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\bin\x64\Debug\WindowsFormsApp1.exe.config
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\bin\x64\Debug\WindowsFormsApp1.exe
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\bin\x64\Debug\WindowsFormsApp1.pdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\obj\x64\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\obj\x64\Debug\WindowsFormsApp1.Form1.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\obj\x64\Debug\WindowsFormsApp1.Properties.Resources.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\obj\x64\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\obj\x64\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\obj\x64\Debug\WindowsFormsApp1.exe
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\obj\x64\Debug\WindowsFormsApp1.pdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия\bin\x64\Debug\БД.accdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БД.accdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\WindowsFormsApp1.exe.config
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\WindowsFormsApp1.exe
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\WindowsFormsApp1.pdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.Form1.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.Properties.Resources.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.exe
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.pdb
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.FormLogin.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.FormRegister.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet.Designer.cs
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet1.Designer.cs
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet.xsc
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet.xsd
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet.xss
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet1.xsc
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet1.xsd
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet1.xss
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.comboTableType.resources
