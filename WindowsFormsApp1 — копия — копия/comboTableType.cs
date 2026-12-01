@@ -10,12 +10,12 @@ namespace WindowsFormsApp1
         public comboTableType()
         {
             InitializeComponent();
+            this.comboBox1.SelectedIndexChanged += new System.EventHandler(this.comboBox1_SelectedIndexChanged);
 
-            // Заполняем выпадающий список значениями, если он пуст в дизайнере
-            if (this.comboBox1.Items.Count == 0)
-            {
-                this.comboBox1.Items.AddRange(new string[] { "Счет", "Цель", "Категория", "Транзакция" });
-            }
+            // Очищаем и добавляем сразу все 4 пункта для всех пользователей
+            this.comboBox1.Items.Clear();
+            this.comboBox1.Items.AddRange(new string[] { "Счет", "Цель", "Категория", "Транзакция" });
+
             this.comboBox1.SelectedIndex = 0;
             UpdateFormFields();
         }
@@ -81,7 +81,7 @@ namespace WindowsFormsApp1
                 else if (selectedTable == "Цель")
                 {
                     // Имя адаптера исправлено под твой проект (с нижним подчеркиванием)
-                    var adapter = new WindowsFormsApp1.БДDataSetTableAdapters.SavingsGoalsTableAdapter();
+                    var adapter = new WindowsFormsApp1.БДDataSet1TableAdapters.SavingsGoalsTableAdapter();
 
                     // Конвертируем введенный текст дедлайна в реальный тип даты перед отправкой в Access
                     DateTime deadlineDate = Convert.ToDateTime(txtField3.Text.Trim());
@@ -89,14 +89,25 @@ namespace WindowsFormsApp1
                     // Суммы передаем строками, а дату передаем как объект DateTime
                     adapter.Insert(CurrentUser.Id, txtField1.Text.Trim(), txtField2.Text.Trim(), "0", deadlineDate);
                 }
+
                 else if (selectedTable == "Категория")
                 {
-                    var adapter = new WindowsFormsApp1.БДDataSetTableAdapters.CategoriesTableAdapter();
-                    adapter.Insert(txtField1.Text.Trim(), txtField4.Text.Trim());
+                    var adapter = new WindowsFormsApp1.БДDataSet1TableAdapters.CategoriesTableAdapter();
+                    var table = new WindowsFormsApp1.БДDataSet1.CategoriesDataTable();
+
+                    // Создаем новую пустую строку и заполняем поля напрямую
+                    var newRow = table.NewCategoriesRow();
+                    newRow.category_name = txtField1.Text.Trim();
+                    newRow.operation_type = txtField4.Text.Trim();
+                    newRow.Id_user = CurrentUser.Id;
+
+                    table.AddCategoriesRow(newRow);
+                    adapter.Update(table);
                 }
+
                 else if (selectedTable == "Транзакция")
                 {
-                    var adapter = new WindowsFormsApp1.БДDataSetTableAdapters.TransactionsTableAdapter();
+                    var adapter = new WindowsFormsApp1.БДDataSet1TableAdapters.TransactionsTableAdapter();
                     // Конвертируем введенный текст в реальный тип даты перед отправкой в Access
                     DateTime operationDate = Convert.ToDateTime(txtField3.Text.Trim());
                     adapter.Insert(CurrentUser.Id, Convert.ToInt32(txtField4.Text), txtField1.Text.Trim(), txtField2.Text.Trim(), operationDate);
@@ -110,6 +121,12 @@ namespace WindowsFormsApp1
             {
                 MessageBox.Show("Ошибка формата ввода данных! Проверьте правильность заполнения полей.\n\nТехническая информация: " + ex.Message, "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+
+        private void btnSave_Click_1(object sender, EventArgs e)
+        {
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
+
         }
     }
 }

@@ -112,6 +112,7 @@
             this.btnSave.TabIndex = 8;
             this.btnSave.Text = "Сохранить";
             this.btnSave.UseVisualStyleBackColor = true;
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click_1);
             // 
             // comboBox1
             // 
@@ -143,7 +144,6 @@
             this.Controls.Add(this.txtField1);
             this.Name = "comboTableType";
             this.Text = "comboTableType";
-        
             this.ResumeLayout(false);
             this.PerformLayout();
 

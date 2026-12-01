@@ -31,3 +31,4 @@
 \\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet1.xsd
 \\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\bin\x64\Debug\БДDataSet1.xss
 \\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.comboTableType.resources
+\\192.168.3.250\Veda\3 курс\ИСП 33\Отчеты ИСП 33 УП ПМ.03\Решение УП ПМ 03\Решение Суровцев\WindowsFormsApp1 — копия — копия\obj\x64\Debug\WindowsFormsApp1.FormSearch.resources
